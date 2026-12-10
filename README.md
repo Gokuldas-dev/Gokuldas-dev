@@ -44,7 +44,7 @@ I'm a multi-cloud certified **Cloud Operations & DevOps Engineer**, currently wo
 - 🚀 **Current focus:** Infrastructure as Code (Terraform), CI/CD automation, and Site Reliability Engineering
 - 📜 **Currently studying for:** AWS Certified AI Practitioner
 - 💡 **Interests:** Scalable cloud architecture, IoT, and automating operational workflows
-- 📫 **Reach me at:** [gokuldasshenoy30@gmail.com](mailto:gokuldasshenoy30@gmail.com)
+- 📫 **Reach me at:** [gokuldasshenoy2@gmail.com](mailto:gokuldasshenoy2@gmail.com)
 
 <br>
 
